@@ -1,0 +1,294 @@
+.services {
+  background: var(--white);
+}
+
+.services__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+/* ---------- Service card ---------- */
+.service-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 32px 28px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  isolation: isolate;
+  transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease), border-color 0.35s;
+}
+
+.service-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--grad-soft);
+  opacity: 0;
+  transition: opacity 0.35s;
+}
+
+.service-card::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 4px;
+  width: 100%;
+  background: var(--grad-primary);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.45s var(--ease);
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  border-color: transparent;
+  box-shadow: var(--shadow-lg);
+}
+
+.service-card:hover::before {
+  opacity: 1;
+}
+
+.service-card:hover::after {
+  transform: scaleX(1);
+}
+
+.service-card__icon {
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  border-radius: 18px;
+  color: var(--white);
+  background: var(--grad-primary);
+  box-shadow: 0 12px 24px -12px rgba(21, 101, 192, 0.8);
+  transition: transform 0.4s var(--ease);
+  flex-shrink: 0;
+}
+
+.service-card:hover .service-card__icon {
+  transform: rotate(-8deg) scale(1.06);
+}
+
+.service-card__title {
+  margin-top: 22px;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.service-card__text {
+  margin-top: 10px;
+  color: var(--muted);
+  flex: 1;
+}
+
+.service-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 22px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--secondary);
+  align-self: flex-start;
+}
+
+.service-card__link svg {
+  transition: transform 0.25s var(--ease);
+}
+
+.service-card__link:hover svg,
+.service-card:hover .service-card__link svg {
+  transform: translateX(5px);
+}
+
+.service-card__link::after {
+  /* makes the whole card clickable */
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+/* ---------- Services page ---------- */
+.services-cat {
+  scroll-margin-top: 90px;
+}
+
+.sd-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.sd-card {
+  display: flex;
+  flex-direction: column;
+  padding: 32px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  scroll-margin-top: 110px;
+  transition: box-shadow 0.35s var(--ease), transform 0.35s var(--ease);
+}
+
+.sd-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+}
+
+.sd-card__head {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.sd-card__title {
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.sd-card__text {
+  margin-top: 18px;
+  color: var(--muted);
+}
+
+.sd-card__benefits {
+  display: grid;
+  gap: 10px;
+  margin-top: 20px;
+  flex: 1;
+}
+
+.sd-card__benefits li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-weight: 500;
+}
+
+.sd-card__benefits svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: var(--accent);
+}
+
+.sd-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 26px;
+  padding-top: 22px;
+  border-top: 1px solid var(--border);
+}
+
+/* ---------- Service detail page ---------- */
+.sdetail {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.sdetail__icon {
+  width: 68px;
+  height: 68px;
+}
+
+.sdetail__title {
+  margin-top: 24px;
+  font-size: clamp(1.7rem, 1.3rem + 1.4vw, 2.4rem);
+  font-weight: 800;
+}
+
+.sdetail__text {
+  margin-top: 18px;
+  font-size: 1.08rem;
+  color: var(--muted);
+}
+
+.sdetail__sub {
+  margin-top: 34px;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.sdetail__benefits {
+  grid-template-columns: 1fr 1fr;
+}
+
+.sdetail__aside {
+  position: sticky;
+  top: 100px;
+}
+
+.sdetail__box {
+  display: grid;
+  gap: 14px;
+  padding: 34px;
+  color: var(--white);
+  background: var(--grad-primary);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+.sdetail__box h3 {
+  color: var(--white);
+  font-size: 1.45rem;
+}
+
+.sdetail__box p {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.sdetail__box .sdetail__box-cat {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #bbdefb;
+}
+
+.related__title {
+  font-size: 1.8rem;
+  font-weight: 800;
+  margin-bottom: 32px;
+}
+
+@media (max-width: 1024px) {
+  .services__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .sdetail {
+    grid-template-columns: 1fr;
+  }
+  .sdetail__aside {
+    position: static;
+  }
+}
+
+@media (max-width: 760px) {
+  .sd-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .services__grid {
+    grid-template-columns: 1fr;
+  }
+  .service-card,
+  .sd-card {
+    padding: 26px 22px;
+  }
+  .sdetail__benefits {
+    grid-template-columns: 1fr;
+  }
+  .sd-card__actions .btn {
+    flex: 1;
+  }
+}

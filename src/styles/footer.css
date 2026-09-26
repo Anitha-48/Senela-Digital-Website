@@ -1,0 +1,124 @@
+.footer {
+  color: rgba(255, 255, 255, 0.72);
+  background: #0a1a33;
+  position: relative;
+}
+
+.footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--grad-primary);
+}
+
+.footer__grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.1fr 1.1fr;
+  gap: 48px;
+  padding-top: 80px;
+  padding-bottom: 56px;
+}
+
+.footer__brand > p {
+  margin-top: 18px;
+  max-width: 320px;
+}
+
+.footer__contact {
+  display: grid;
+  gap: 10px;
+  margin: 22px 0;
+}
+
+.footer__contact li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer__contact svg {
+  color: var(--bright);
+}
+
+.footer__contact a:hover {
+  color: var(--white);
+}
+
+.social-links--footer a {
+  color: var(--white);
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.social-links--footer a:hover {
+  background: var(--accent);
+}
+
+.footer__heading {
+  margin-bottom: 18px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--white);
+}
+
+.footer__col ul {
+  display: grid;
+  gap: 10px;
+}
+
+.footer__col a {
+  display: inline-block;
+  font-size: 0.95rem;
+  transition: color 0.2s, transform 0.2s var(--ease);
+}
+
+.footer__col a:hover {
+  color: var(--white);
+  transform: translateX(4px);
+}
+
+.footer__bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.footer__bottom-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 22px;
+  padding-bottom: 22px;
+  font-size: 0.88rem;
+}
+
+.footer__bottom ul {
+  display: flex;
+  gap: 22px;
+}
+
+.footer__bottom a:hover {
+  color: var(--white);
+}
+
+@media (max-width: 1024px) {
+  .footer__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .footer__grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    padding-top: 64px;
+  }
+  .footer__bottom-inner {
+    flex-direction: column;
+    text-align: center;
+    padding-bottom: 96px; /* room for floating buttons */
+  }
+}
