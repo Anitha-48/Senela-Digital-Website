@@ -29,7 +29,7 @@
 
   /* Layout & effects */
   --container: 1200px;
-  --header-h: 76px;
+  --header-h: 124px;
   --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
   --radius-lg: 20px;
   --radius-xl: 28px;

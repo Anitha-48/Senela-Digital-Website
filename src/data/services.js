@@ -1,9 +1,3 @@
-// ---------------------------------------------------------------
-// All services. Edit titles, descriptions and benefits here.
-// `icon` must match a key in src/components/ServiceIcon.jsx
-// `featured: true` services show on the home page (in `homeOrder`).
-// ---------------------------------------------------------------
-
 export const serviceCategories = [
   { id: 'digital-marketing', label: 'Digital Marketing' },
   { id: 'web-services', label: 'Web Services' },
@@ -16,7 +10,9 @@ export const services = [
     title: 'Google Ads',
     category: 'digital-marketing',
     icon: 'google-ads',
-    short: 'Reach the right customers at the right moment with targeted paid search campaigns.',
+    image: 'https://springboard-digital.com.au/wp-content/uploads/2022/03/image-ads.jpg',
+    short:
+      'Reach the right customers at the right moment with targeted paid search campaigns.',
     description:
       'We plan, build and manage Google Search, Display and Performance Max campaigns around the keywords your customers actually use, so every rupee of ad spend works toward enquiries and sales.',
     benefits: [
@@ -26,12 +22,15 @@ export const services = [
       'Weekly bid and budget optimisation',
     ],
   },
+
   {
     slug: 'youtube-advertising',
     title: 'YouTube Advertising',
     category: 'digital-marketing',
     icon: 'youtube',
-    short: 'Reach your audience through engaging video advertising campaigns.',
+    image: 'https://cdn.prod.website-files.com/60ef088dd8fef99352abb434/648086a7c966468d8a1f581d_The%20Guide%20To%20YouTube%20Marketing%20Strategy-05.webp',
+    short:
+      'Reach your audience through engaging video advertising campaigns.',
     description:
       'Put your brand in front of viewers with skippable, bumper and in-feed video ads, targeted by interest, location and intent, and measured against real business goals.',
     benefits: [
@@ -41,12 +40,15 @@ export const services = [
       'View-through and conversion reporting',
     ],
   },
+
   {
     slug: 'social-media-ads',
     title: 'Social Media Ads',
     category: 'digital-marketing',
     icon: 'social',
-    short: 'Build meaningful audience engagement through strategic social media campaigns.',
+    image: 'https://www.postbeyond.com/wp-content/uploads/2021/02/social-media-importance-min.png',
+    short:
+      'Build meaningful audience engagement through strategic social media campaigns.',
     description:
       'Campaigns across Instagram, Facebook and LinkedIn that combine scroll-stopping creatives with precise audience targeting to grow followers, engagement and leads.',
     benefits: [
@@ -56,12 +58,15 @@ export const services = [
       'Monthly performance insights',
     ],
   },
+
   {
     slug: 'content-seo',
     title: 'Content & SEO',
     category: 'digital-marketing',
     icon: 'content',
-    short: 'Create useful, search-friendly content that builds authority and visibility.',
+    image: 'https://prioritymarketing.com/wp-content/uploads/2026/05/priority-marketing-entity-seo-1024x683.jpeg',
+    short:
+      'Create useful, search-friendly content that builds authority and visibility.',
     description:
       'Blogs, landing pages and service pages written for people first and optimised for search, so your website answers customer questions and ranks for them.',
     benefits: [
@@ -71,12 +76,15 @@ export const services = [
       'Refreshing and improving existing pages',
     ],
   },
+
   {
     slug: 'facebook-advertising',
     title: 'Facebook Advertising',
     category: 'digital-marketing',
     icon: 'facebook-ads',
-    short: 'Reach targeted audiences through creative and data-driven Facebook campaigns.',
+    image: 'https://www.privyr.com/blog/wp-content/uploads/2023/07/Everything-you-need-to-get-started-with-Facebook-Lead-Ads-in-2023-1200x900.jpg',
+    short:
+      'Reach targeted audiences through creative and data-driven Facebook campaigns.',
     description:
       'Lead generation, traffic and sales campaigns on Facebook and Instagram, built on Meta Pixel data and tested creative so costs go down while results go up.',
     benefits: [
@@ -86,12 +94,15 @@ export const services = [
       'Cost-per-lead focused optimisation',
     ],
   },
+
   {
     slug: 'seo-optimization',
     title: 'SEO Optimization',
     category: 'digital-marketing',
     icon: 'seo',
-    short: 'Improve your search visibility and attract consistent organic traffic.',
+    image: 'https://img.magnific.com/premium-vector/seo-search-engine-optimization-concept_387612-621.jpg?semt=ais_hybrid&w=740&q=80',
+    short:
+      'Improve your search visibility and attract consistent organic traffic.',
     description:
       'Technical, on-page and local SEO that fixes what holds your website back and helps you appear when nearby customers search for your services.',
     benefits: [
@@ -101,12 +112,15 @@ export const services = [
       'Quality link building and ranking reports',
     ],
   },
+
   {
     slug: 'digital-marketing-agency',
     title: 'Digital Marketing Advertising Agency',
     category: 'digital-marketing',
     icon: 'agency',
-    short: 'A complete, managed digital marketing team for your business.',
+    image: '/images/services/digital-marketing-agency.jpg',
+    short:
+      'A complete, managed digital marketing team for your business.',
     description:
       'One partner for strategy, ads, SEO, social media and creatives. We become your extended marketing team and report on the numbers that matter to your business.',
     benefits: [
@@ -123,7 +137,9 @@ export const services = [
     title: 'Web Development',
     category: 'web-services',
     icon: 'web',
-    short: 'Build fast, responsive and conversion-focused websites that represent your brand.',
+    image: 'https://mojodesign.io/wp-content/uploads/2023/12/Screenshot_7.jpeg',
+    short:
+      'Build fast, responsive and conversion-focused websites that represent your brand.',
     description:
       'Custom business websites designed around your customers and built for speed, mobile devices and search engines, with clear calls to action on every page.',
     benefits: [
@@ -133,12 +149,15 @@ export const services = [
       'Easy content updates after launch',
     ],
   },
+
   {
     slug: 'software-development',
     title: 'Software Development',
     category: 'web-services',
     icon: 'software',
-    short: 'Custom software and web applications that simplify how you work.',
+    image: '/images/services/software-development.jpg',
+    short:
+      'Custom software and web applications that simplify how you work.',
     description:
       'Dashboards, CRMs, booking systems and internal tools tailored to your workflow, built with modern, maintainable technology.',
     benefits: [
@@ -148,12 +167,15 @@ export const services = [
       'Ongoing maintenance and support',
     ],
   },
+
   {
     slug: 'ecommerce-development',
     title: 'E-commerce Development',
     category: 'web-services',
     icon: 'ecommerce',
-    short: 'Create scalable online stores designed for better customer experiences and conversions.',
+    image: 'https://i0.wp.com/www.magetop.com/blog/wp-content/uploads/2022/06/E-Commerce-Development-Bloom-IT.jpg?resize=800%2C445&ssl=1',
+    short:
+      'Create scalable online stores designed for better customer experiences and conversions.',
     description:
       'Online stores with smooth product browsing, secure payments and simple order management, designed to turn visitors into repeat customers.',
     benefits: [
@@ -163,12 +185,15 @@ export const services = [
       'Store analytics and marketing tools',
     ],
   },
+
   {
     slug: 'wordpress-development',
     title: 'WordPress Development',
     category: 'web-services',
     icon: 'wordpress',
-    short: 'Flexible WordPress websites you can manage with ease.',
+    image: '/images/services/wordpress-development.jpg',
+    short:
+      'Flexible WordPress websites you can manage with ease.',
     description:
       'Professional WordPress websites and WooCommerce stores with custom themes, fast hosting setup and an admin panel your team can use confidently.',
     benefits: [
@@ -178,12 +203,15 @@ export const services = [
       'Training for your team',
     ],
   },
+
   {
     slug: 'graphic-designing',
     title: 'Graphic Designing',
     category: 'web-services',
     icon: 'design',
-    short: 'Create professional visual identities, social media creatives and advertising designs.',
+    image: 'https://learn.g2.com/hubfs/iStock-1191609321%20(1).jpg',
+    short:
+      'Create professional visual identities, social media creatives and advertising designs.',
     description:
       'Logos, brand kits, social media creatives, brochures and ad designs that give your business a consistent, professional look everywhere it appears.',
     benefits: [
@@ -195,7 +223,10 @@ export const services = [
   },
 ];
 
-// Order of the nine cards on the home page "Our Unique Marketing Ideas" section
+// ---------------------------------------------------------------
+// Home page services
+// ---------------------------------------------------------------
+
 export const homeServiceSlugs = [
   'google-ads',
   'seo-optimization',
@@ -214,6 +245,8 @@ export const homeTitleOverrides = {
   'social-media-ads': 'Social Media Marketing',
 };
 
-export const getServiceBySlug = (slug) => services.find((s) => s.slug === slug);
+export const getServiceBySlug = (slug) =>
+  services.find((s) => s.slug === slug);
+
 export const getServicesByCategory = (category) =>
   services.filter((s) => s.category === category);

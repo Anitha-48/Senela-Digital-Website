@@ -152,12 +152,12 @@ export default function Navbar() {
           <p className="topbar__tag">{siteConfig.tagline}</p>
           <div className="topbar__contact">
             <a href={siteConfig.phoneLink}>
-              <Phone size={14} aria-hidden="true" /> {siteConfig.phone}
+              <Phone size={18} aria-hidden="true" /> {siteConfig.phone}
             </a>
             <a href={siteConfig.emailLink}>
-              <Mail size={14} aria-hidden="true" /> {siteConfig.email}
+              <Mail size={18} aria-hidden="true" /> {siteConfig.email}
             </a>
-            <SocialLinks className="social-links--topbar" size={14} />
+            <SocialLinks className="social-links--topbar" size={20} />
           </div>
         </div>
       </div>

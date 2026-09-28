@@ -7,16 +7,11 @@
 /* Top contact bar */
 .topbar {
   background: var(--primary);
-  color: rgba(255, 255, 255, 0.88);
-  font-size: 0.83rem;
+  color: white;
+  font-size: 0.9rem;
   overflow: hidden;
-  max-height: 44px;
+  max-height: 52px;
   transition: max-height 0.35s var(--ease), opacity 0.3s;
-}
-
-.site-header.is-scrolled .topbar {
-  max-height: 0;
-  opacity: 0;
 }
 
 .topbar__inner {
@@ -24,7 +19,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  height: 40px;
+  height: 48px;
 }
 
 .topbar__tag {
@@ -40,7 +35,7 @@
 .topbar__contact > a {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 10px;
   transition: color 0.2s;
 }
 
@@ -49,12 +44,12 @@
 }
 
 .social-links--topbar {
-  gap: 6px;
+  gap: 12px;
 }
 
 .social-links--topbar a {
-  width: 26px;
-  height: 26px;
+  width: 40px;
+  height: 40px;
   color: var(--white);
   background: rgba(255, 255, 255, 0.1);
   border-color: transparent;
@@ -107,7 +102,7 @@
   align-items: center;
   gap: 4px;
   padding: 10px 12px;
-  font-size: 0.93rem;
+  font-size: 1rem;
   font-weight: 500;
   color: var(--text);
   background: none;
@@ -344,7 +339,7 @@
 @media (max-width: 1180px) {
   .nav__link {
     padding: 10px 8px;
-    font-size: 0.9rem;
+    font-size: 0.95rem;
   }
 }
 
@@ -375,6 +370,6 @@
   }
   .topbar__contact {
     justify-content: center;
-    font-size: 0.78rem;
+    font-size: 0.84rem;
   }
 }
