@@ -1,3 +1,25 @@
+/* =====================================================
+   TESTIMONIALS - Teal / Emerald / Amber theme
+   (no brown, blue or red)
+   Keep these variables in your global :root
+   (same ones used in hero.css, plus --grad-soft).
+   ===================================================== */
+:root {
+  --primary: #0f766e;
+  --secondary: #134e4a;
+  --bright: #14b8a6;
+  --accent: #f59e0b;
+
+  --text: #0f172a;
+  --muted: #475569;
+  --bg: #f3faf8;
+  --white: #ffffff;
+  --border: #d5e7e3;
+
+  --grad-primary: linear-gradient(135deg, #0f766e, #14b8a6);
+  --grad-soft: linear-gradient(160deg, #e6f7f4 0%, #f6fbfa 100%);
+}
+
 .testimonials {
   background: var(--white);
   overflow: hidden;
@@ -46,8 +68,8 @@
 }
 
 .tcard__stars .is-filled {
-  color: #f5b301;
-  fill: #f5b301;
+  color: var(--accent);
+  fill: var(--accent);
 }
 
 .tcard__text {
@@ -70,6 +92,7 @@
 .tcard__author strong {
   display: block;
   font-weight: 700;
+  color: var(--text);
 }
 
 .tcard__author small {
@@ -125,6 +148,12 @@
   transform: scale(1.06);
 }
 
+.tslider__btn:focus-visible,
+.tslider__dot:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
 .tslider__dots {
   display: flex;
   gap: 8px;
@@ -136,14 +165,14 @@
   padding: 0;
   border-radius: 999px;
   border: 0;
-  background: #c9d7ea;
+  background: #b9d6d1;
   cursor: pointer;
   transition: width 0.35s var(--ease), background 0.3s;
 }
 
 .tslider__dot.is-active {
   width: 28px;
-  background: var(--secondary);
+  background: var(--primary);
 }
 
 /* testimonials page wall */
@@ -161,6 +190,12 @@
   background: var(--white);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
+  transition: border-color 0.25s, box-shadow 0.25s;
+}
+
+.twall__card:hover {
+  border-color: var(--bright);
+  box-shadow: var(--shadow);
 }
 
 .twall__card .tcard__stars {
@@ -181,6 +216,7 @@
 
 .twall__author strong {
   display: block;
+  color: var(--text);
 }
 
 .twall__author small {

@@ -1,9 +1,4 @@
-// ---------------------------------------------------------------
-// Central place for brand & contact details.
-// Change anything here and it updates across the whole website.
-// ---------------------------------------------------------------
-import logoMark from '../assets/images/logo-mark.svg';
-
+import logoMark from '../assets/images/senela-logo.jpeg';
 export const siteConfig = {
   name: 'Senela Digital',
   shortName: 'Senela',
@@ -17,13 +12,13 @@ export const siteConfig = {
   phoneLink: 'tel:+919585901999',
   whatsappLink:
     'https://wa.me/919585901999?text=Hi%20Senela%20Digital%2C%20I%27d%20like%20to%20discuss%20my%20project.',
-  email: 'senela@gmail.com',
-  emailLink: 'mailto:senela@gmail.com',
+  email: 'info@senelainternational.com',
+  emailLink: 'mailto:info@senelainternational.com',
   location: 'Tamil Nadu, India',
   social: [
-    { name: 'Facebook', icon: 'facebook', url: 'https://www.facebook.com/' },
-    { name: 'LinkedIn', icon: 'linkedin', url: 'https://www.linkedin.com/' },
-    { name: 'Instagram', icon: 'instagram', url: 'https://www.instagram.com/' },
+    { name: 'Facebook', icon: 'facebook', url: '' },
+    { name: 'LinkedIn', icon: 'linkedin', url: '' },
+    { name: 'Instagram', icon: 'instagram', url: '' },
   ],
   year: 2026,
 };

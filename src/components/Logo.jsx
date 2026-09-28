@@ -1,8 +1,5 @@
 import { Link } from 'react-router-dom';
 import { siteConfig } from '../data/siteConfig';
-
-// To use your own logo image, replace src/assets/images/logo-mark.svg
-// or set `siteConfig.logo`. Set `showText={false}` for an image-only logo.
 export default function Logo({ light = false, showText = true, onClick }) {
   return (
     <Link
