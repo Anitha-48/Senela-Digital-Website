@@ -147,21 +147,6 @@ export default function Navbar() {
 
   return (
     <header className={`site-header ${scrolled ? 'is-scrolled' : ''}`}>
-      <div className="topbar">
-        <div className="container topbar__inner">
-          <p className="topbar__tag">{siteConfig.tagline}</p>
-          <div className="topbar__contact">
-            <a href={siteConfig.phoneLink}>
-              <Phone size={18} aria-hidden="true" /> {siteConfig.phone}
-            </a>
-            <a href={siteConfig.emailLink}>
-              <Mail size={18} aria-hidden="true" /> {siteConfig.email}
-            </a>
-            <SocialLinks className="social-links--topbar" size={20} />
-          </div>
-        </div>
-      </div>
-
       <motion.nav
         className="navbar"
         aria-label="Main navigation"
@@ -170,7 +155,7 @@ export default function Navbar() {
         transition={{ duration: 0.5, ease: 'easeOut' }}
       >
         <div className="container navbar__inner">
-          <Logo onClick={close} />
+          <Logo showText={false} onClick={close} />
 
           <ul className="nav">
             {navLinks.map((item) =>
@@ -191,6 +176,7 @@ export default function Navbar() {
           </ul>
 
           <div className="navbar__actions">
+            <SocialLinks className="social-links--navbar" size={14} />
             <Link to="/contact" className="btn btn--primary btn--sm navbar__cta">
               Free Audit
             </Link>
@@ -230,7 +216,7 @@ export default function Navbar() {
               transition={{ type: 'tween', duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
             >
               <div className="mnav__head">
-                <Logo onClick={close} />
+                <Logo showText={false} onClick={close} />
                 <button type="button" className="navbar__toggle" aria-label="Close menu" onClick={close}>
                   <X size={24} />
                 </button>

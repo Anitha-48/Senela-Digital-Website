@@ -19,23 +19,33 @@ function ServiceDetailCard({ service, index }) {
       viewport={{ once: true, amount: 0.15 }}
       transition={{ duration: 0.55, delay: (index % 2) * 0.1 }}
     >
-      <div className="sd-card__head">
-        <span className="service-card__icon"><ServiceIcon name={service.icon} size={26} /></span>
-        <h3 className="sd-card__title">{service.title}</h3>
+      <div className="sd-card__image-wrapper">
+        <img
+          src={service.image}
+          alt={service.title}
+          className="sd-card__image"
+          loading="lazy"
+        />
       </div>
-      <p className="sd-card__text">{service.description}</p>
-      <ul className="sd-card__benefits" aria-label={`${service.title} key benefits`}>
-        {service.benefits.map((b) => (
-          <li key={b}><CheckCircle2 size={17} aria-hidden="true" /> {b}</li>
-        ))}
-      </ul>
-      <div className="sd-card__actions">
-        <Link to={`/services/${service.slug}`} className="btn btn--outline btn--sm">
-          Learn More <ArrowRight size={16} aria-hidden="true" />
-        </Link>
-        <Link to={`/contact?service=${encodeURIComponent(service.title)}`} className="btn btn--text btn--sm">
-          <MessageCircle size={16} aria-hidden="true" /> Enquire now
-        </Link>
+      <div className="sd-card__content">
+        <span className="service-card__icon sd-card__icon">
+          <ServiceIcon name={service.icon} size={26} />
+        </span>
+        <h3 className="sd-card__title">{service.title}</h3>
+        <p className="sd-card__text">{service.description}</p>
+        <ul className="sd-card__benefits" aria-label={`${service.title} key benefits`}>
+          {service.benefits.map((b) => (
+            <li key={b}><CheckCircle2 size={17} aria-hidden="true" /> {b}</li>
+          ))}
+        </ul>
+        <div className="sd-card__actions">
+          <Link to={`/services/${service.slug}`} className="btn btn--outline btn--sm">
+            Learn More <ArrowRight size={16} aria-hidden="true" />
+          </Link>
+          <Link to={`/contact?service=${encodeURIComponent(service.title)}`} className="btn btn--text btn--sm">
+            <MessageCircle size={16} aria-hidden="true" /> Enquire now
+          </Link>
+        </div>
       </div>
     </motion.article>
   );

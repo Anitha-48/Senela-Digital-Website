@@ -118,7 +118,7 @@ export const services = [
     title: 'Digital Marketing Advertising Agency',
     category: 'digital-marketing',
     icon: 'agency',
-    image: '/images/services/digital-marketing-agency.jpg',
+    image: 'https://byzerotechnologies.com/blog/wp-content/uploads/2025/08/Top-digital-marketing-companies-in-India.jpeg',
     short:
       'A complete, managed digital marketing team for your business.',
     description:
@@ -155,7 +155,7 @@ export const services = [
     title: 'Software Development',
     category: 'web-services',
     icon: 'software',
-    image: '/images/services/software-development.jpg',
+    image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_u8_5x3WH1vq1W0LYIOUKezpQL4-PTpq1ZA9cDKJlJGW0G5t8OyfLJVX_&s=10',
     short:
       'Custom software and web applications that simplify how you work.',
     description:
@@ -191,7 +191,7 @@ export const services = [
     title: 'WordPress Development',
     category: 'web-services',
     icon: 'wordpress',
-    image: '/images/services/wordpress-development.jpg',
+    image: 'https://www.popwebdesign.net/images/web-development/graphics/header-wordpress-development.jpg',
     short:
       'Flexible WordPress websites you can manage with ease.',
     description:

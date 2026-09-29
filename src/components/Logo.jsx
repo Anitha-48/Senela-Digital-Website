@@ -4,11 +4,17 @@ export default function Logo({ light = false, showText = true, onClick }) {
   return (
     <Link
       to="/"
-      className={`logo ${light ? 'logo--light' : ''}`}
+      className={`logo ${light ? 'logo--light' : ''} ${!showText ? 'logo--mark-only' : ''}`}
       aria-label={`${siteConfig.name} home`}
       onClick={onClick}
     >
-      <img src={siteConfig.logo} alt="Senela Digital Logo" className="logo__mark" width="40" height="40" />
+      <img
+        src={siteConfig.logo}
+        alt="Senela Digital Logo"
+        className="logo__mark"
+        width={showText ? 48 : 200}
+        height={showText ? 48 : 50}
+      />
       {showText && (
         <span className="logo__text">
           <span className="logo__name">Senela</span>
