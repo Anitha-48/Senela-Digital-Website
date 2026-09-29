@@ -37,6 +37,11 @@
 
 .navbar__inner {
   display: flex;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0 clamp(20px, 3vw, 48px);
   align-items: center;
   justify-content: space-between;
   gap: 16px;

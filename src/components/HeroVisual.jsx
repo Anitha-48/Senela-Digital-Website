@@ -7,16 +7,12 @@ const float = (delay = 0, distance = 10) => ({
   transition: { duration: 5, delay, repeat: Infinity, ease: 'easeInOut' },
 });
 
-const bars = [38, 52, 44, 66, 58, 78, 72, 92];
-
 export default function HeroVisual() {
   const reduce = useReducedMotion();
   const f = (d, dist) => (reduce ? {} : float(d, dist));
 
   return (
     <div className="hero-visual" aria-hidden="true">
-      <div className="hero-visual__halo" />
-
       {/* Laptop */}
       <motion.div
         className="laptop"
@@ -25,67 +21,13 @@ export default function HeroVisual() {
         transition={{ duration: 0.9, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
       >
         <div className="laptop__screen">
-          <div className="dash">
-            <div className="dash__bar">
-              <span /><span /><span />
-              <div className="dash__url">senela.digital/dashboard</div>
-            </div>
-            <div className="dash__body">
-              <aside className="dash__side">
-                <i className="is-on" /><i /><i /><i /><i />
-              </aside>
-              <div className="dash__main">
-                <div className="dash__kpis">
-                  <div className="kpi">
-                    <small>Visitors</small>
-                    <strong>48.2k</strong>
-                    <em>+32%</em>
-                  </div>
-                  <div className="kpi">
-                    <small>Leads</small>
-                    <strong>1,284</strong>
-                    <em>+54%</em>
-                  </div>
-                  <div className="kpi kpi--hide-sm">
-                    <small>ROAS</small>
-                    <strong>4.6x</strong>
-                    <em>+18%</em>
-                  </div>
-                </div>
-                <div className="dash__chart">
-                  <svg viewBox="0 0 300 110" preserveAspectRatio="none">
-                    <defs>
-                      <linearGradient id="hv-area" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0" stopColor="#42A5F5" stopOpacity="0.45" />
-                        <stop offset="1" stopColor="#42A5F5" stopOpacity="0" />
-                      </linearGradient>
-                    </defs>
-                    <path d="M0 90 C40 80 60 86 90 66 S150 60 180 44 S240 30 300 12 L300 110 L0 110 Z" fill="url(#hv-area)" />
-                    <motion.path
-                      d="M0 90 C40 80 60 86 90 66 S150 60 180 44 S240 30 300 12"
-                      fill="none"
-                      stroke="#1976D2"
-                      strokeWidth="3"
-                      strokeLinecap="round"
-                      initial={{ pathLength: 0 }}
-                      animate={{ pathLength: 1 }}
-                      transition={{ duration: 1.8, delay: 0.9, ease: 'easeInOut' }}
-                    />
-                  </svg>
-                </div>
-                <div className="dash__bars">
-                  {bars.map((h, i) => (
-                    <motion.span
-                      key={i}
-                      initial={{ height: 0 }}
-                      animate={{ height: `${h}%` }}
-                      transition={{ duration: 0.7, delay: 1 + i * 0.07, ease: 'easeOut' }}
-                    />
-                  ))}
-                </div>
-              </div>
-            </div>
-          </div>
+          <img
+            className="laptop__screen-image"
+            src="https://www.graphicsmerlin.com/wp-content/uploads/2023/05/map-lying-wooden-table.jpg"
+            alt=""
+            loading="eager"
+            decoding="async"
+          />
         </div>
         <div className="laptop__base" />
       </motion.div>

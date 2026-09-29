@@ -416,6 +416,79 @@
   color: #bbdefb;
 }
 
+.service-spotlight {
+  padding: 64px 0;
+  background: var(--grad-soft);
+}
+
+.service-spotlight__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 300px) minmax(0, 1fr);
+  align-items: center;
+  gap: 48px;
+  max-width: 1000px;
+}
+
+.service-spotlight__image {
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  animation: service-spotlight-float 6s ease-in-out infinite;
+}
+
+.service-spotlight__image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s var(--ease);
+}
+
+.service-spotlight__image:hover img {
+  transform: scale(1.04);
+}
+
+.service-spotlight__eyebrow {
+  color: var(--primary);
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.service-spotlight__copy h2 {
+  margin-top: 10px;
+  color: var(--text);
+  font-size: 1.6rem;
+  line-height: 1.25;
+}
+
+.service-spotlight__copy p {
+  margin-top: 12px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+@keyframes service-spotlight-float {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -7px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .service-spotlight__image {
+    animation: none;
+  }
+
+  .service-spotlight__image img {
+    transition: none;
+  }
+}
+
 .related__title {
   font-size: 1.8rem;
   font-weight: 800;
@@ -490,6 +563,15 @@
 
   .sdetail__benefits {
     grid-template-columns: 1fr;
+  }
+
+  .service-spotlight__layout {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .service-spotlight__image {
+    max-width: 280px;
   }
 
   .sd-card__actions .btn {

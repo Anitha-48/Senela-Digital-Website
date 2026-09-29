@@ -154,7 +154,7 @@ export default function Navbar() {
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.5, ease: 'easeOut' }}
       >
-        <div className="container navbar__inner">
+        <div className="navbar__inner">
           <Logo showText={false} onClick={close} />
 
           <ul className="nav">

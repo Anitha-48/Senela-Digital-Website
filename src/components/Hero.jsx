@@ -16,12 +16,6 @@ const item = {
 export default function Hero() {
   return (
     <section className="hero" aria-labelledby="hero-title">
-      <div className="hero__bg" aria-hidden="true">
-        <div className="hero__grid" />
-        <div className="hero__blob hero__blob--one" />
-        <div className="hero__blob hero__blob--two" />
-      </div>
-
       <div className="container hero__inner">
         <motion.div className="hero__content" variants={container} initial="hidden" animate="show">
           <motion.p className="hero__badge" variants={item}>

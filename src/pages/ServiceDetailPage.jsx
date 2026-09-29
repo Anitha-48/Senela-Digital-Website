@@ -5,7 +5,6 @@ import PageHero from '../components/PageHero';
 import ServiceIcon from '../components/ServiceIcon';
 import ServiceCard from '../components/ServiceCard';
 import Reveal from '../components/Reveal';
-import Process from '../components/Process';
 import CTA from '../components/CTA';
 import NotFound from './NotFound';
 import { getServiceBySlug, serviceCategories, services } from '../data/services';
@@ -54,7 +53,18 @@ export default function ServiceDetailPage() {
         </div>
       </section>
 
-      <Process />
+      <section className="section service-spotlight" aria-labelledby="service-spotlight-title">
+        <div className="container service-spotlight__layout">
+          <Reveal className="service-spotlight__image">
+            <img src={service.image} alt={`${service.title} service visual`} loading="lazy" />
+          </Reveal>
+          <Reveal className="service-spotlight__copy" delay={0.1}>
+            <span className="service-spotlight__eyebrow">{category?.label}</span>
+            <h2 id="service-spotlight-title">{service.benefits[0]}</h2>
+            <p>{service.short}</p>
+          </Reveal>
+        </div>
+      </section>
 
       {related.length > 0 && (
         <section className="section section--tint" aria-labelledby="related-title">
