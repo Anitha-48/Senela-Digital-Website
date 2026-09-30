@@ -24,7 +24,7 @@ export default function About({ showButtons = true, headingLevel = 'h2' }) {
           <span className="section-heading__kicker">About Senela Digital</span>
           <Heading id="about-title" className="about__title">Who We Are</Heading>
           <p className="about__text">
-            Senela Digital is a creative digital marketing and technology agency helping businesses establish,
+            Senela Digital is creative digital marketing and technology agency helping businesses establish,
             strengthen and grow their online presence. We combine strategy, technology, creativity and data-driven
             marketing to create digital solutions that deliver meaningful business outcomes.
           </p>

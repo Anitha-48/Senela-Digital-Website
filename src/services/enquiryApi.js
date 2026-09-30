@@ -1,28 +1,41 @@
-// ---------------------------------------------------------------
-// Enquiry submission. When your backend is ready, set
-// VITE_ENQUIRY_API_URL in a .env file and this will POST the form as JSON.
-// Without it, a demo handler simulates a successful submission.
-// ---------------------------------------------------------------
+const API_URL = 'http://127.0.0.1:8000/api';
 
-const API_URL = import.meta.env.VITE_ENQUIRY_API_URL;
+export async function submitEnquiry(data) {
+  const response = await fetch(`${API_URL}/enquiries/submit/`, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify(data),
+  });
 
-export async function submitEnquiry(payload) {
-  if (API_URL) {
-    const res = await fetch(API_URL, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(payload),
-    });
-    if (!res.ok) {
-      throw new Error('The server could not accept your enquiry. Please try again or call us.');
+  let result;
+
+  try {
+    result = await response.json();
+  } catch {
+    throw new Error('The server returned an invalid response.');
+  }
+
+  if (!response.ok) {
+    let errorMessage = 'Unable to submit your enquiry.';
+
+    if (result?.errors) {
+      errorMessage = Object.entries(result.errors)
+        .map(([field, messages]) => {
+          const message = Array.isArray(messages)
+            ? messages.join(', ')
+            : String(messages);
+
+          return `${field}: ${message}`;
+        })
+        .join(' ');
+    } else if (result?.message) {
+      errorMessage = result.message;
     }
-    return res.json().catch(() => ({ ok: true }));
+
+    throw new Error(errorMessage);
   }
 
-  // Demo mode: simulate network delay
-  await new Promise((resolve) => setTimeout(resolve, 1200));
-  if (import.meta.env.DEV) {
-    console.info('[Senela Digital] Enquiry (demo mode):', payload);
-  }
-  return { ok: true };
+  return result;
 }
