@@ -1,7 +1,6 @@
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { ArrowRight, CheckCircle2, MessageCircle } from 'lucide-react';
-import HeroVisual from './HeroVisual';
 import '../styles/hero.css';
 
 const container = {

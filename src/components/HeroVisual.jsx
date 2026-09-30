@@ -13,8 +13,6 @@ export default function HeroVisual() {
 
   return (
     <div className="hero-visual" aria-hidden="true">
-<<<<<<< HEAD
-=======
       {/* Laptop */}
       <motion.div
         className="laptop"
@@ -34,7 +32,6 @@ export default function HeroVisual() {
         <div className="laptop__base" />
       </motion.div>
 
->>>>>>> b0b1e2d8bc2533285eeacee4f9d8544ac98882ca
       {/* Floating stat cards */}
       <motion.div
         className="float-card float-card--growth"
