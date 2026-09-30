@@ -2,7 +2,7 @@ import { services } from './services';
 
 const toLinks = (category) =>
 	services
-		.filter((service) => service.category === category)
+		.filter((service) => service.category === category && service.slug !== 'facebook-advertising')
 		.map((service) => ({ label: service.title, to: `/services/${service.slug}` }));
 
 export const navLinks = [
@@ -18,7 +18,6 @@ export const navLinks = [
 		to: '/services#web-services',
 		children: toLinks('web-services'),
 	},
-	{ label: 'Meta Ads', to: '/services/facebook-advertising' },
 	{ label: 'Testimonials', to: '/testimonials' },
 	{ label: 'Contact', to: '/contact' },
 ];

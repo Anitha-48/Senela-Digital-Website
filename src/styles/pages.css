@@ -11,12 +11,10 @@
   content: '';
   position: absolute;
   z-index: -1;
-  inset: -12px;
+  inset: 0;
   background-image: var(--hero-image);
   background-position: center;
   background-size: cover;
-  filter: blur(10px);
-  transform: scale(1.03);
 }
 
 .page-hero__inner {
