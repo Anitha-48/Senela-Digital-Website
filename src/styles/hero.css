@@ -464,6 +464,12 @@
 }
 
 @media (max-width: 640px) {
+  .hero::before {
+    background-image:
+      linear-gradient(180deg, rgba(8, 32, 42, 0.72) 0%, rgba(8, 32, 42, 0.56) 64%, rgba(8, 32, 42, 0.42) 100%),
+      url('../assets/images/digital-bg1.png');
+  }
+
   .hero {
     padding: calc(var(--header-h) + 36px) 0 64px;
   }
@@ -472,10 +478,15 @@
     padding: 7px 14px;
   }
   .hero__text {
-    font-size: 1.03rem;
+    display: none;
+  }
+  .hero__actions {
+    flex-direction: column;
+    align-items: center;
   }
   .hero__actions .btn {
-    width: 100%;
+    width: auto;
+    max-width: 100%;
   }
   .hero-visual {
     aspect-ratio: 1 / 1;

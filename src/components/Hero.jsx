@@ -28,10 +28,10 @@ export default function Hero() {
             content, Senela Digital helps businesses build a stronger digital presence and achieve measurable growth.
           </motion.p>
           <motion.div className="hero__actions" variants={item}>
-            <Link to="/contact" className="btn btn--primary btn--lg">
+            <Link to="/contact" className="btn btn--primary btn--sm">
               Get Free Digital Audit <ArrowRight size={18} aria-hidden="true" />
             </Link>
-            <Link to="/contact" className="btn btn--ghost btn--lg">
+            <Link to="/contact" className="btn btn--ghost btn--sm">
               <MessageCircle size={18} aria-hidden="true" /> Let&apos;s Talk
             </Link>
           </motion.div>

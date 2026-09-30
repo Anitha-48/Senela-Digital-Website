@@ -1359,6 +1359,17 @@
 
 @media (max-width: 640px) {
 
+  .about__actions {
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+
+  .about__actions .btn {
+    width: auto;
+    max-width: 100%;
+  }
+
   .about-main,
   .services-showcase,
   .approach-section,

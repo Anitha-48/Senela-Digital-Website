@@ -38,10 +38,10 @@ export default function About({ showButtons = true, headingLevel = 'h2' }) {
           </ul>
           {showButtons && (
             <div className="about__actions">
-              <Link to="/about" className="btn btn--primary">
+              <Link to="/about" className="btn btn--primary btn--sm">
                 Learn More About Us <ArrowRight size={18} aria-hidden="true" />
               </Link>
-              <Link to="/contact" className="btn btn--outline">
+              <Link to="/contact" className="btn btn--outline btn--sm">
                 Let&apos;s Talk
               </Link>
             </div>

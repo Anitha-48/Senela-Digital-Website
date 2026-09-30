@@ -1,6 +1,5 @@
 import { Link } from 'react-router-dom';
 import { Mail, Phone } from 'lucide-react';
-import Logo from './Logo';
 import SocialLinks from './SocialLinks';
 import { siteConfig } from '../data/siteConfig';
 import { getServiceBySlug } from '../data/services';
@@ -41,7 +40,6 @@ export default function Footer() {
     <footer className="footer">
       <div className="container footer__grid">
         <div className="footer__brand">
-          <Logo light />
           <p>{siteConfig.description}</p>
           <ul className="footer__contact">
             <li>
