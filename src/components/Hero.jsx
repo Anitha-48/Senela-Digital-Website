@@ -1,6 +1,10 @@
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { ArrowRight, CheckCircle2, MessageCircle } from 'lucide-react';
+<<<<<<< HEAD
+=======
+import HeroVisual from './HeroVisual';
+>>>>>>> b0b1e2d8bc2533285eeacee4f9d8544ac98882ca
 import '../styles/hero.css';
 
 const container = {
@@ -41,6 +45,11 @@ export default function Hero() {
             <li><CheckCircle2 size={16} aria-hidden="true" /> No long lock-ins</li>
           </motion.ul>
         </motion.div>
+<<<<<<< HEAD
+=======
+
+        <HeroVisual />
+>>>>>>> b0b1e2d8bc2533285eeacee4f9d8544ac98882ca
       </div>
     </section>
   );

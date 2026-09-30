@@ -41,6 +41,7 @@ Add `avatar: 'image-url'` to a testimonial. Otherwise initials are shown.
 
 ## Connecting the contact form to a backend
 
+<<<<<<< HEAD
 The Django API is in `backend/Digital`; submitted enquiries are saved to its SQLite database. Start it from the repository root in one terminal:
 
 ```
@@ -50,6 +51,16 @@ cd backend/Digital
 ```
 
 In a second terminal, copy `.env.example` to `.env` in the repository root if it does not already exist, then start the frontend with `npm run dev`. Restart Vite after changing the API URL. The API accepts `{ name, email, phone, company, service, message, submittedAt, source }` at `http://127.0.0.1:8000/api/enquiries/` and returns `201` when saved. Its Django app, serializer, view, URL configuration and migration are in `backend/Digital/enquiries/`.
+=======
+The form posts JSON to the URL in `VITE_ENQUIRY_API_URL`. Copy `.env.example` to `.env` and set it:
+
+```
+VITE_ENQUIRY_API_URL=https://your-api.com/enquiries
+```
+
+Payload: `{ name, email, phone, company, service, message, submittedAt, source }`.
+Without the variable, the form runs in demo mode and shows the success message. Logic lives in `src/services/enquiryApi.js`.
+>>>>>>> b0b1e2d8bc2533285eeacee4f9d8544ac98882ca
 
 ## Pages & routes
 

@@ -13,6 +13,28 @@ export default function HeroVisual() {
 
   return (
     <div className="hero-visual" aria-hidden="true">
+<<<<<<< HEAD
+=======
+      {/* Laptop */}
+      <motion.div
+        className="laptop"
+        initial={{ opacity: 0, y: 40, scale: 0.96 }}
+        animate={{ opacity: 1, y: 0, scale: 1 }}
+        transition={{ duration: 0.9, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
+      >
+        <div className="laptop__screen">
+          <img
+            className="laptop__screen-image"
+            src="https://www.graphicsmerlin.com/wp-content/uploads/2023/05/map-lying-wooden-table.jpg"
+            alt=""
+            loading="eager"
+            decoding="async"
+          />
+        </div>
+        <div className="laptop__base" />
+      </motion.div>
+
+>>>>>>> b0b1e2d8bc2533285eeacee4f9d8544ac98882ca
       {/* Floating stat cards */}
       <motion.div
         className="float-card float-card--growth"
