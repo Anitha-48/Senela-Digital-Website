@@ -183,7 +183,7 @@ export default function AboutPage() {
                 <div className="about-image-glow" />
 
                 <img
-                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjbW9WWF71Ts2KuoBC-UvTYX2So8cOhGm0p6ski8Tl4g&s=10"
+                  src="https://jmbliss.com/wp-content/uploads/2026/05/4-blog-jmbliss-scaled.png"
                   alt="Senela Digital business solutions"
                 />
 

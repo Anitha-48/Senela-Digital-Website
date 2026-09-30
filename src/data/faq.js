@@ -1,42 +1,42 @@
 export const faqs = [
   {
-    q: 'What digital marketing services do you provide?',
-    a: 'We offer Google Ads, YouTube advertising, Facebook and Instagram ads, social media marketing, SEO, content writing and graphic design, along with website, e-commerce and software development.',
+    q: 'What digital marketing services do you offer?',
+    a: 'We offer a complete range of digital marketing services, including Google Ads, YouTube advertising, social media advertising, SEO, content marketing, Facebook advertising, and customized digital marketing strategies.',
   },
   {
-    q: 'Do you provide Google Ads management?',
-    a: 'Yes. We handle everything from keyword research and campaign setup to conversion tracking, ad copy, bid optimisation and monthly reporting.',
+    q: 'How can digital marketing help grow my business?',
+    a: 'Digital marketing helps your business reach the right audience, increase brand visibility, generate quality leads, drive website traffic, and improve customer engagement through targeted online campaigns.',
   },
   {
-    q: "Can you help improve my website's SEO?",
-    a: 'Absolutely. We start with a full SEO audit, fix technical issues, improve on-page content and speed, optimise your Google Business Profile and build quality links over time.',
+    q: 'How long does it take to see results from digital marketing?',
+    a: 'The time required depends on the service and your business goals. Paid advertising can generate results quickly, while SEO and content marketing usually require consistent effort over several months to build sustainable results.',
   },
   {
-    q: 'Do you build e-commerce websites?',
-    a: 'Yes. We build secure, mobile-friendly online stores with product management, payment gateways, shipping integration and a checkout designed for conversions.',
+    q: 'Do you provide SEO services for websites?',
+    a: "Yes. We provide SEO services that include keyword research, on-page optimization, technical SEO, content optimization, link-building strategies, and performance monitoring to improve your website's search visibility.",
   },
   {
-    q: 'Do you provide social media advertising?',
-    a: 'Yes. We plan and run paid campaigns on Facebook, Instagram, LinkedIn and YouTube, including creatives, targeting, testing and optimisation.',
+    q: 'Do you manage Google Ads and social media advertising?',
+    a: 'Yes. We create, manage, and optimize paid advertising campaigns across platforms such as Google, YouTube, Facebook, and Instagram based on your target audience and marketing objectives.',
   },
   {
-    q: 'Can you create websites for small businesses?',
-    a: 'Yes. Many of our clients are small and growing businesses. We offer affordable, professional websites that are easy to update and ready to bring in enquiries.',
+    q: 'Do you provide website design and development?',
+    a: 'Yes. We design and develop responsive, user-friendly websites for businesses, including corporate websites, e-commerce websites, portfolio websites, and customized web applications.',
   },
   {
-    q: 'Do you provide WordPress development?',
-    a: 'Yes. We build custom WordPress websites and WooCommerce stores, and we train your team to manage content confidently.',
+    q: 'Do you provide social media management and content creation?',
+    a: 'Yes. We can manage your social media presence by creating engaging content, designing creatives, planning posts, and managing campaigns to help maintain consistent brand communication.',
   },
   {
-    q: 'How long does it take to build a website?',
-    a: 'A standard business website usually takes 2–4 weeks. E-commerce stores and custom applications take longer depending on features. We share a clear timeline before starting.',
+    q: 'How much does digital marketing cost?',
+    a: 'The cost depends on your business requirements, selected services, campaign objectives, and advertising budget. We can create a customized plan based on your specific needs.',
   },
   {
     q: 'Do you provide customized digital marketing strategies?',
-    a: 'Every strategy we create is based on your business, audience, competitors and budget. We do not sell one-size-fits-all packages.',
+    a: 'Yes. Every business has different goals and audiences. We analyze your business, competitors, target audience, and online presence before developing a strategy tailored to your requirements.',
   },
   {
     q: 'How can I get started with Senela Digital?',
-    a: 'Call us on 9585901999, send an email to senela@gmail.com or fill in the contact form. We will start with a free digital audit and a short discussion about your goals.',
+    a: 'Getting started is simple. Contact us through our website, phone, or email and share your business requirements. Our team will discuss your goals and recommend suitable digital marketing and web solutions.',
   },
 ];

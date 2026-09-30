@@ -43,19 +43,19 @@ export const services = [
 
   {
     slug: 'social-media-ads',
-    title: 'Social Media Ads',
+    title: 'Meta Ads',
     category: 'digital-marketing',
     icon: 'social',
-    image: 'https://www.postbeyond.com/wp-content/uploads/2021/02/social-media-importance-min.png',
+    image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZxiRMM77db9qkpymTIC1y7YIi2h4BLKNaVQ5smn8ugw&s=10',
     short:
-      'Build meaningful audience engagement through strategic social media campaigns.',
+      'Reach the right audience on Facebook and Instagram with conversion-focused Meta ad campaigns.',
     description:
-      'Campaigns across Instagram, Facebook and LinkedIn that combine scroll-stopping creatives with precise audience targeting to grow followers, engagement and leads.',
+      'We plan and optimize campaigns across Meta platforms using precise audience targeting, creative testing, and conversion data to grow awareness, enquiries, and sales.',
     benefits: [
-      'Platform-specific campaign strategy',
-      'Creative design for posts, reels and stories',
-      'Retargeting and lookalike audiences',
-      'Monthly performance insights',
+      'Facebook and Instagram campaign strategy',
+      'Ad creative for feeds, Reels, and Stories',
+      'Retargeting and lookalike audience setup',
+      'Pixel tracking and performance optimisation',
     ],
   },
 
@@ -79,12 +79,12 @@ export const services = [
 
   {
     slug: 'facebook-advertising',
-    title: 'Facebook Advertising',
+    title: 'Lead Generation',
     category: 'digital-marketing',
     icon: 'facebook-ads',
     image: 'https://www.privyr.com/blog/wp-content/uploads/2023/07/Everything-you-need-to-get-started-with-Facebook-Lead-Ads-in-2023-1200x900.jpg',
     short:
-      'Reach targeted audiences through creative and data-driven Facebook campaigns.',
+      'Turn interested prospects into qualified enquiries with targeted campaigns that drive measurable growth.',
     description:
       'Lead generation, traffic and sales campaigns on Facebook and Instagram, built on Meta Pixel data and tested creative so costs go down while results go up.',
     benefits: [

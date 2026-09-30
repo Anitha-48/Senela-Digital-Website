@@ -1,7 +1,7 @@
 import Seo from '../components/Seo';
 import PageHero from '../components/PageHero';
 import Contact from '../components/Contact';
-import FAQ from '../components/FAQ';
+
 
 export default function ContactPage() {
   return (
@@ -13,7 +13,7 @@ export default function ContactPage() {
         subtitle="Get a free digital audit and a clear plan for your next stage of growth."
       />
       <Contact showHeading={false} />
-      <FAQ />
+      
     </>
   );
 }

@@ -9,7 +9,7 @@
   isolation: isolate;
   padding: 88px 48px;
   border-radius: var(--radius-xl);
-  background: linear-gradient(120deg, #0b3d91 0%, #1565c0 55%, #42a5f5 100%);
+  background: linear-gradient(120deg, var(--secondary) 0%, var(--primary) 55%, var(--bright) 100%);
   color: var(--white);
   text-align: center;
   box-shadow: var(--shadow-lg);
@@ -62,7 +62,7 @@
 .cta__sub {
   font-size: 1rem;
   font-weight: 600;
-  color: #bbdefb;
+  color: var(--accent);
 }
 
 .cta__title {
