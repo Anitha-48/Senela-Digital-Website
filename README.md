@@ -41,26 +41,16 @@ Add `avatar: 'image-url'` to a testimonial. Otherwise initials are shown.
 
 ## Connecting the contact form to a backend
 
-<<<<<<< HEAD
-The Django API is in `backend/Digital`; submitted enquiries are saved to its SQLite database. Start it from the repository root in one terminal:
+The contact form sends submissions to the Node API at `/api/enquiries/submit/`. The API emails enquiries to `CONTACT_TO` using the SMTP settings in `.env`; SMTP credentials are only read by the server.
 
-```
-cd backend/Digital
-../env/Scripts/python.exe manage.py migrate
-../env/Scripts/python.exe manage.py runserver
-```
+For local development, copy `.env.example` to `.env` and set the SMTP values. Run the backend and frontend in separate terminals:
 
-In a second terminal, copy `.env.example` to `.env` in the repository root if it does not already exist, then start the frontend with `npm run dev`. Restart Vite after changing the API URL. The API accepts `{ name, email, phone, company, service, message, submittedAt, source }` at `http://127.0.0.1:8000/api/enquiries/` and returns `201` when saved. Its Django app, serializer, view, URL configuration and migration are in `backend/Digital/enquiries/`.
-=======
-The form posts JSON to the URL in `VITE_ENQUIRY_API_URL`. Copy `.env.example` to `.env` and set it:
-
-```
-VITE_ENQUIRY_API_URL=https://your-api.com/enquiries
+```bash
+npm run dev:backend
+npm run dev
 ```
 
-Payload: `{ name, email, phone, company, service, message, submittedAt, source }`.
-Without the variable, the form runs in demo mode and shows the success message. Logic lives in `src/services/enquiryApi.js`.
->>>>>>> b0b1e2d8bc2533285eeacee4f9d8544ac98882ca
+Vite proxies `/api` to the backend port in `PORT`. Vercel serves the same Node handler as a serverless function. Configure `SMTP_HOST`, `SMTP_PORT`, `SMTP_SECURE`, `SMTP_USER`, `SMTP_PASS`, `MAIL_FROM`, and `CONTACT_TO` as server-side environment variables in Vercel.
 
 ## Pages & routes
 

@@ -16,10 +16,10 @@ export const siteConfig = {
   emailLink: 'mailto:info@senelainternational.com',
   location: 'Tamil Nadu, India',
   social: [
-    { name: 'Facebook', icon: 'facebook', url: '' },
-    { name: 'LinkedIn', icon: 'linkedin', url: '' },
-    { name: 'Instagram', icon: 'instagram', url: '' },
-    { name: 'YouTube', icon: 'youtube', url: '' },
+    { name: 'Facebook', icon: 'facebook', url: 'https://www.facebook.com/SenelaDigitalTechnologies/' },
+    { name: 'LinkedIn', icon: 'linkedin', url: 'https://www.linkedin.com/in/senela-international-901730315/' },
+    { name: 'Instagram', icon: 'instagram', url: 'https://www.instagram.com/senela_digital_technologies/' },
+    // { name: 'YouTube', icon: 'youtube', url: '' },
   ],
   year: 2026,
 };
