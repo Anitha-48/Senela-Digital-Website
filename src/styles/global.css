@@ -275,12 +275,15 @@ main {
 }
 
 .logo--mark-only .logo__mark {
-  width: 200px;
-  height: auto;
-  max-height: 64px;
-  object-fit: contain;
+  width: 300px;
+  height: 64px;
+  max-height: none;
+  object-fit: cover;
+  object-position: center;
+  display: block;
   border-radius: 0;
   box-shadow: none;
+  /* border:2px solid red ; */
 }
 
 .logo__text {

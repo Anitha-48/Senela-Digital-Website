@@ -1,4 +1,4 @@
-import logoMark from '../assets/images/senela-logo.jpeg';
+import logoMark from '../assets/images/Senela-logo.jpg';
 export const siteConfig = {
   name: 'Senela Digital',
   shortName: 'Senela',
@@ -19,6 +19,7 @@ export const siteConfig = {
     { name: 'Facebook', icon: 'facebook', url: '' },
     { name: 'LinkedIn', icon: 'linkedin', url: '' },
     { name: 'Instagram', icon: 'instagram', url: '' },
+    { name: 'YouTube', icon: 'youtube', url: '' },
   ],
   year: 2026,
 };

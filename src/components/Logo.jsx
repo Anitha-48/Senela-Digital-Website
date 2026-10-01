@@ -12,8 +12,8 @@ export default function Logo({ light = false, showText = true, onClick }) {
         src={siteConfig.logo}
         alt="Senela Digital Logo"
         className="logo__mark"
-        width={showText ? 48 : 200}
-        height={showText ? 48 : 50}
+        width={showText ? 48 : 300}
+        height={showText ? 48 : 64}
       />
       {showText && (
         <span className="logo__text">
