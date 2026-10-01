@@ -5,11 +5,6 @@ import {
   CheckCircle,
   ArrowRight,
   Code2,
-  Search,
-  Megaphone,
-  Palette,
-  BarChart3,
-  Smartphone,
 } from 'lucide-react';
 
 import Seo from '../components/Seo';
@@ -22,37 +17,31 @@ import '../styles/pages.css';
 
 const services = [
   {
-    icon: Code2,
     number: '01',
     title: 'Web Development',
     text: 'Modern, responsive and professional websites built around your business goals.',
   },
   {
-    icon: Search,
     number: '02',
     title: 'SEO',
     text: 'Improve your online visibility and help customers discover your business.',
   },
   {
-    icon: Megaphone,
     number: '03',
     title: 'Digital Marketing',
     text: 'Reach the right audience with creative and focused digital campaigns.',
   },
   {
-    icon: Smartphone,
     number: '04',
     title: 'Social Media',
     text: 'Build a strong and consistent presence across social media platforms.',
   },
   {
-    icon: Palette,
     number: '05',
     title: 'Branding & Design',
     text: 'Create a visual identity that makes your business professional and memorable.',
   },
   {
-    icon: BarChart3,
     number: '06',
     title: 'Digital Strategy',
     text: 'Create a clear digital roadmap connecting your website, marketing and brand.',
@@ -265,7 +254,7 @@ export default function AboutPage() {
           <div className="service-grid">
 
             {services.map(
-              ({ icon: Icon, number, title, text }, index) => (
+              ({ number, title, text }, index) => (
 
                 <Reveal
                   key={number}
@@ -274,15 +263,9 @@ export default function AboutPage() {
                 >
 
                   <div className="service-card__top">
-
-                    <div className="service-icon">
-                      <Icon size={23} />
-                    </div>
-
-                    <span>
+                    <div className="service-number" aria-hidden="true">
                       {number}
-                    </span>
-
+                    </div>
                   </div>
 
                   <h3>
