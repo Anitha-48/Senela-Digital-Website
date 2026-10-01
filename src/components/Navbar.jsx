@@ -177,7 +177,7 @@ export default function Navbar() {
 
           <div className="navbar__actions">
             <SocialLinks className="social-links--navbar" size={14} />
-            <Link to="/contact" className="btn btn--primary btn--sm navbar__cta">
+            <Link to="/contact" className="btn btn--primary btn--lg navbar__cta">
               Free Audit
             </Link>
             <button
@@ -194,15 +194,13 @@ export default function Navbar() {
         </div>
       </motion.nav>
 
-      <AnimatePresence>
-        {menuOpen && (
-          <>
+      {menuOpen && (
+        <>
             <motion.div
               className="mnav__backdrop"
               onClick={close}
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
-              exit={{ opacity: 0 }}
             />
             <motion.div
               id="mobile-menu"
@@ -212,7 +210,6 @@ export default function Navbar() {
               aria-label="Mobile navigation"
               initial={{ x: '100%' }}
               animate={{ x: 0 }}
-              exit={{ x: '100%' }}
               transition={{ type: 'tween', duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
             >
               <div className="mnav__head">
@@ -252,9 +249,8 @@ export default function Navbar() {
                 <SocialLinks className="social-links--mnav" />
               </div>
             </motion.div>
-          </>
-        )}
-      </AnimatePresence>
+        </>
+      )}
     </header>
   );
 }

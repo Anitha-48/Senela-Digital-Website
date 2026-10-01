@@ -396,7 +396,7 @@ export default function ContactForm() {
                 ))}
             </optgroup>
 
-            <optgroup label="Web Services">
+            <optgroup label="AI-Integrated Web Services">
               {services
                 .filter(
                   (s) =>

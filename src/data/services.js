@@ -1,6 +1,6 @@
 export const serviceCategories = [
   { id: 'digital-marketing', label: 'Digital Marketing' },
-  { id: 'web-services', label: 'Web Services' },
+  { id: 'web-services', label: 'AI-Integrated Web Services' },
 ];
 
 export const services = [
@@ -131,39 +131,75 @@ export const services = [
     ],
   },
 
-  // ---------------- Web Services ----------------
+  {
+    slug: 'ai-video-generation',
+    title: 'AI Video Generation',
+    category: 'digital-marketing',
+    icon: 'youtube',
+    image: 'https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=1200&q=80',
+    short:
+      'Create engaging, on-brand videos for campaigns and social channels with AI-assisted production.',
+    description:
+      'Turn campaign ideas into polished video content with AI-assisted scripting, visual generation and editing, guided by your brand and marketing goals.',
+    benefits: [
+      'Campaign concepts and video scripts',
+      'AI-assisted video and visual production',
+      'Platform-ready edits for social channels',
+      'Brand review and creative refinement',
+    ],
+  },
+
+  {
+    slug: 'ai-marketing-automation',
+    title: 'AI Marketing Automation',
+    category: 'digital-marketing',
+    icon: 'optimize',
+    image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80',
+    short:
+      'Automate repetitive marketing tasks and follow-ups with practical AI-powered workflows.',
+    description:
+      'Connect your marketing tools with AI-assisted workflows that organise leads, support timely follow-ups and reduce repetitive campaign tasks while keeping your team in control.',
+    benefits: [
+      'Marketing workflow and automation planning',
+      'Lead routing and follow-up automation',
+      'AI-assisted content and campaign workflows',
+      'Integration setup and performance monitoring',
+    ],
+  },
+
+  // ---------------- AI-Integrated Web Services ----------------
   {
     slug: 'web-development',
-    title: 'Web Development',
+    title: 'AI-Integrated Web Development',
     category: 'web-services',
     icon: 'web',
     image: 'https://mojodesign.io/wp-content/uploads/2023/12/Screenshot_7.jpeg',
     short:
-      'Build fast, responsive and conversion-focused websites that represent your brand.',
+      'Build fast, responsive websites with practical AI features tailored to your business.',
     description:
-      'Custom business websites designed around your customers and built for speed, mobile devices and search engines, with clear calls to action on every page.',
+      'Custom business websites designed around your customers and built for speed, mobile devices and search engines. Add useful AI capabilities such as intelligent assistants, smarter search or automated customer interactions where they support your goals.',
     benefits: [
       'Custom UI/UX design',
       'Mobile-first, responsive build',
-      'SEO-ready structure and fast loading',
+      'AI feature and third-party integration options',
       'Easy content updates after launch',
     ],
   },
 
   {
     slug: 'software-development',
-    title: 'Software Development',
+    title: 'AI-Integrated Software Development',
     category: 'web-services',
     icon: 'software',
     image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_u8_5x3WH1vq1W0LYIOUKezpQL4-PTpq1ZA9cDKJlJGW0G5t8OyfLJVX_&s=10',
     short:
-      'Custom software and web applications that simplify how you work.',
+      'Custom software and web applications enhanced with AI capabilities for your workflows.',
     description:
-      'Dashboards, CRMs, booking systems and internal tools tailored to your workflow, built with modern, maintainable technology.',
+      'Dashboards, CRMs, booking systems and internal tools tailored to your workflow, built with modern, maintainable technology and optional AI integrations for tasks such as recommendations, document processing and workflow assistance.',
     benefits: [
       'Requirement analysis and planning',
-      'Custom web applications and portals',
-      'API and third-party integrations',
+      'Custom applications with AI integration options',
+      'API and third-party service integrations',
       'Ongoing maintenance and support',
     ],
   },

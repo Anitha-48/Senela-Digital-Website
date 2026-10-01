@@ -575,6 +575,6 @@
   }
 
   .sd-card__actions .btn {
-    flex: 1;
+    flex: 0 1 auto;
   }
 }

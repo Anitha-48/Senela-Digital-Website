@@ -55,7 +55,7 @@ export default function Footer() {
         </div>
         <Column title="Quick Links" links={quickLinks} />
         <Column title="Digital Marketing" links={toLinks(marketingSlugs)} />
-        <Column title="Web Services" links={toLinks(webSlugs)} />
+        <Column title="AI-Integrated Web Services" links={toLinks(webSlugs)} />
       </div>
       <div className="footer__bottom">
         <div className="container footer__bottom-inner">

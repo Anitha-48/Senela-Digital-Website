@@ -404,16 +404,21 @@ main {
   }
   .btn {
     min-height: 44px;
-    padding: 11px 18px;
+    width: auto;
+    max-width: 100%;
+    padding: 11px 12px;
     font-size: 0.9rem;
   }
   .btn--lg {
-    padding: 11px 18px;
+    padding: 11px 14px;
     font-size: 0.92rem;
   }
   .btn--sm {
-    padding: 10px 16px;
+    padding: 10px 12px;
     font-size: 0.86rem;
+  }
+  .btn--block {
+    width: auto;
   }
   .section {
     padding: 72px 0;
@@ -425,6 +430,6 @@ main {
     font-size: 1.02rem;
   }
   .section-cta .btn {
-    width: 100%;
+    width: auto;
   }
 }

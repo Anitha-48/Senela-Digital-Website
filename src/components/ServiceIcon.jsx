@@ -2,7 +2,7 @@ import {
   Search,
   TrendingUp,
   MonitorSmartphone,
-  Share2,
+  Instagram,
   PlayCircle,
   FileText,
   Megaphone,
@@ -26,7 +26,7 @@ import {
 const map = {
   'google-ads': Target,
   youtube: PlayCircle,
-  social: Share2,
+  social: Instagram,
   content: FileText,
   'facebook-ads': Megaphone,
   seo: Search,
