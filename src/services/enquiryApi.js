@@ -1,4 +1,7 @@
-const API_URL = '/api/enquiries/submit/';
+const API_BASE_URL = import.meta.env.DEV
+  ? ''
+  : 'https://backend.seneladigital.com';
+const API_URL = `${API_BASE_URL}/api/enquiries/submit/`;
 
 export async function submitEnquiry(data) {
   const response = await fetch(API_URL, {
