@@ -1,8 +1,5 @@
 /* =====================================================
    HERO SECTION - Teal / Emerald / Amber theme
-   (no brown, blue or red)
-   Put these variables in your global :root if you
-   don't already have them.
    ===================================================== */
 :root {
   --primary: #0f766e;   /* deep teal - main brand */
@@ -462,7 +459,6 @@
     justify-self: center;
   }
 }
-
 @media (max-width: 768px) {
   .hero::before {
     background-image:
@@ -471,9 +467,14 @@
   }
 
   .hero {
+    display: flex;
+    align-items: center;
     min-height: 100vh;
     min-height: 100svh;
     padding: 100px 0 48px;
+  }
+  .hero__inner {
+    width: 100%;
   }
   .hero__badge {
     font-size: 0.78rem;

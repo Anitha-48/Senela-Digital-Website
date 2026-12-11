@@ -156,25 +156,6 @@
   padding-left: 18px;
 }
 
-.dropdown__footer {
-  margin-top: 6px;
-  padding-top: 6px;
-  border-top: 1px solid var(--border);
-}
-
-.dropdown__all {
-  display: block;
-  padding: 10px 14px;
-  font-size: 0.86rem;
-  font-weight: 600;
-  color: var(--accent);
-  border-radius: 10px;
-}
-
-.dropdown__all:hover {
-  background: var(--tint);
-}
-
 .navbar__actions {
   display: flex;
   flex-shrink: 0;
@@ -296,11 +277,6 @@
 
 .mnav__sub a:hover {
   color: var(--secondary);
-}
-
-.mnav__sub .mnav__all {
-  font-weight: 600;
-  color: var(--accent);
 }
 
 .mnav__foot {

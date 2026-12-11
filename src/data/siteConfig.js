@@ -14,7 +14,7 @@ export const siteConfig = {
     'https://wa.me/919585901999?text=Hi%20Senela%20Digital%2C%20I%27d%20like%20to%20discuss%20my%20project.',
   email: 'info@senelainternational.com',
   emailLink: 'mailto:info@senelainternational.com',
-  location: 'Tamil Nadu, India',
+  location: 'Porur,Chennai',
   social: [
     { name: 'Facebook', icon: 'facebook', url: 'https://www.facebook.com/SenelaDigitalTechnologies/' },
     { name: 'LinkedIn', icon: 'linkedin', url: 'https://www.linkedin.com/in/senela-international-901730315/' },

@@ -11,16 +11,24 @@ import '../styles/navbar.css';
 
 function DesktopDropdown({ item }) {
   const [open, setOpen] = useState(false);
+  const [pinned, setPinned] = useState(false);
   const ref = useRef(null);
   const location = useLocation();
   const childPaths = item.children.map((c) => c.to.split(/[?#]/)[0]);
   const isActive = childPaths.includes(location.pathname);
 
-  useEffect(() => setOpen(false), [location]);
+  useEffect(() => {
+    setOpen(false);
+    setPinned(false);
+  }, [location]);
 
   useEffect(() => {
-    const onKey = (e) => e.key === 'Escape' && setOpen(false);
-    const onClick = (e) => ref.current && !ref.current.contains(e.target) && setOpen(false);
+    const close = () => {
+      setOpen(false);
+      setPinned(false);
+    };
+    const onKey = (e) => e.key === 'Escape' && close();
+    const onClick = (e) => ref.current && !ref.current.contains(e.target) && close();
     document.addEventListener('keydown', onKey);
     document.addEventListener('mousedown', onClick);
     return () => {
@@ -33,17 +41,25 @@ function DesktopDropdown({ item }) {
     <li
       ref={ref}
       className={`nav__item nav__item--dropdown ${open ? 'is-open' : ''}`}
-      onMouseEnter={() => setOpen(true)}
-      onMouseLeave={() => setOpen(false)}
-      onBlur={(e) => !e.currentTarget.contains(e.relatedTarget) && setOpen(false)}
+      onMouseEnter={() => !pinned && setOpen(true)}
+      onMouseLeave={() => !pinned && setOpen(false)}
+      onBlur={(e) => {
+        if (!e.currentTarget.contains(e.relatedTarget)) {
+          setOpen(false);
+          setPinned(false);
+        }
+      }}
     >
       <button
         type="button"
         className={`nav__link nav__trigger ${isActive ? 'is-active' : ''}`}
         aria-expanded={open}
         aria-haspopup="true"
-        // Mouse users open on hover; keyboard users (detail === 0) toggle with Enter/Space
-        onClick={(e) => (e.detail === 0 ? setOpen((o) => !o) : setOpen(true))}
+        onClick={() => {
+          const nextPinned = !pinned;
+          setPinned(nextPinned);
+          setOpen(nextPinned);
+        }}
       >
         {item.label}
         <ChevronDown size={15} className="nav__chevron" aria-hidden="true" />
@@ -64,11 +80,6 @@ function DesktopDropdown({ item }) {
                 </Link>
               </li>
             ))}
-            <li className="dropdown__footer">
-              <Link to={item.to} className="dropdown__all">
-                View all {item.label.toLowerCase()}
-              </Link>
-            </li>
           </motion.ul>
         )}
       </AnimatePresence>
@@ -108,11 +119,6 @@ function MobileGroup({ item, onNavigate }) {
                 </Link>
               </li>
             ))}
-            <li>
-              <Link to={item.to} onClick={onNavigate} className="mnav__all">
-                View all
-              </Link>
-            </li>
           </motion.ul>
         )}
       </AnimatePresence>

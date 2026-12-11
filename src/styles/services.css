@@ -321,9 +321,7 @@
 
 .sdetail {
   display: grid;
-  grid-template-columns: 1.4fr 1fr;
-  gap: 56px;
-  align-items: start;
+  grid-template-columns: minmax(0, 1fr);
 }
 
 .sdetail__icon {
@@ -384,36 +382,6 @@
 
 .sdetail__benefits {
   grid-template-columns: 1fr 1fr;
-}
-
-.sdetail__aside {
-  position: sticky;
-  top: 100px;
-}
-
-.sdetail__box {
-  display: grid;
-  gap: 14px;
-  padding: 34px;
-  color: var(--white);
-  background: var(--grad-primary);
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-lg);
-}
-
-.sdetail__box h3 {
-  color: var(--white);
-  font-size: 1.45rem;
-}
-
-.sdetail__box p {
-  color: rgba(255, 255, 255, 0.82);
-}
-
-.sdetail__box .sdetail__box-cat {
-  font-size: 0.85rem;
-  font-weight: 600;
-  color: #bbdefb;
 }
 
 .service-spotlight {
@@ -489,12 +457,6 @@
   }
 }
 
-.related__title {
-  font-size: 1.8rem;
-  font-weight: 800;
-  margin-bottom: 32px;
-}
-
 /* =========================================================
    TABLET
    ========================================================= */
@@ -506,10 +468,6 @@
 
   .sdetail {
     grid-template-columns: 1fr;
-  }
-
-  .sdetail__aside {
-    position: static;
   }
 
   .sdetail__image-wrapper {

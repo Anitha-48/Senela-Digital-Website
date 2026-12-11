@@ -13,7 +13,7 @@ function ContactGraphic() {
         <linearGradient id="ct-g" x1="0" y1="0" x2="1" y2="1">
           <stop offset="0" stopColor="#42A5F5" />
           <stop offset="1" stopColor="#1565C0" />
-        </linearGradient>
+        </linearGradient>  
       </defs>
       <rect x="20" y="30" width="170" height="54" rx="16" fill="rgba(255,255,255,0.14)" />
       <rect x="36" y="46" width="110" height="8" rx="4" fill="rgba(255,255,255,0.8)" />
@@ -28,7 +28,6 @@ function ContactGraphic() {
     </svg>
   );
 }
-
 export default function Contact({ showHeading = true }) {
   return (
     <section className="section contact" id="contact" aria-labelledby="contact-title">

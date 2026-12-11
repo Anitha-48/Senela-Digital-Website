@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Mail, Phone } from 'lucide-react';
+import { Mail, MapPin, Phone } from 'lucide-react';
 import SocialLinks from './SocialLinks';
 import { siteConfig } from '../data/siteConfig';
 import { getServiceBySlug } from '../data/services';
@@ -9,13 +9,21 @@ const quickLinks = [
   { label: 'Home', to: '/' },
   { label: 'About Us', to: '/about' },
   { label: 'Services', to: '/services' },
-  { label: 'Portfolio', to: '/portfolio' },
   { label: 'Testimonials', to: '/testimonials' },
   { label: 'Contact', to: '/contact' },
 ];
 
-const marketingSlugs = ['google-ads', 'youtube-advertising', 'social-media-ads', 'seo-optimization', 'content-seo', 'facebook-advertising'];
-const webSlugs = ['web-development', 'software-development', 'ecommerce-development', 'wordpress-development', 'graphic-designing'];
+const serviceSlugs = [
+  'web-development',
+  'software-development',
+  'ecommerce-development',
+  'crm-management',
+  'digital-marketing-agency',
+  'ai-video-generation',
+  'whatsapp-api-integration',
+  'ai-calling',
+  'ai-chatbot',
+];
 
 const toLinks = (slugs) =>
   slugs.map(getServiceBySlug).filter(Boolean).map((s) => ({ label: s.title, to: `/services/${s.slug}` }));
@@ -40,7 +48,15 @@ export default function Footer() {
     <footer className="footer">
       <div className="container footer__grid">
         <div className="footer__brand">
+          <h3 className="footer__company">SENELA DIGITAL </h3>
           <p>{siteConfig.description}</p>
+          <div className="footer__address">
+            <MapPin size={16} aria-hidden="true" />
+            <address>
+              K&amp;T Business Tower, No. 3, 3A, 3rd Floor, Gowriammal First Street,
+              Rajagopal Nagar, Porur, Chennai - 600116. Tamil Nadu.
+            </address>
+          </div>
           <ul className="footer__contact">
             <li>
               <Phone size={16} aria-hidden="true" />
@@ -54,8 +70,7 @@ export default function Footer() {
           <SocialLinks className="social-links--footer" />
         </div>
         <Column title="Quick Links" links={quickLinks} />
-        <Column title="Digital Marketing" links={toLinks(marketingSlugs)} />
-        <Column title="AI-Integrated Web Services" links={toLinks(webSlugs)} />
+        <Column title="Our Services" links={toLinks(serviceSlugs)} />
       </div>
       <div className="footer__bottom">
         <div className="container footer__bottom-inner">
